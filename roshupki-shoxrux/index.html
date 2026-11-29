@@ -3,65 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101114">
-<title>ROSHUPKI SHOXRUX — Контакты</title>
-<meta name="description" content="Персональная NFC-визитка ROSHUPKI SHOXRUX.">
+<meta name="theme-color" content="#08090a">
+<title>Roshupki Shoxrux — Digital Card</title>
+<meta name="description" content="Персональная NFC-визитка Roshupki Shoxrux.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#101114;--gold:#d9b878;--white:#f6f4ef;--muted:#aaa8a1;--line:#ffffff20}
+:root{color-scheme:dark;--bg:#08090a;--silver:#eceded;--muted:#9a9da2;--line:#ffffff16}
 *{box-sizing:border-box}
-body{margin:0;min-height:100svh;padding:26px 16px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 0%,#38332a 0%,#1b1b1d 38%,var(--bg) 78%);font-family:Arial,Helvetica,sans-serif;color:var(--white)}
-main{width:min(100%,430px);position:relative;overflow:hidden;border:1px solid #d9b87845;border-radius:28px;background:linear-gradient(155deg,#26252a,#17181b 58%,#121316);box-shadow:0 28px 90px #0009}
-main:before{content:"";position:absolute;width:300px;height:300px;top:-205px;right:-130px;border:1px solid #d9b87835;border-radius:50%;box-shadow:0 0 0 24px #d9b87809,0 0 0 48px #d9b87806;pointer-events:none}
-.inner{position:relative;padding:32px 27px 25px}
-.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:52px}
-.brand{display:flex;align-items:center;gap:11px}
-.mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:13px;display:grid;place-items:center;color:var(--gold);font:17px Georgia,serif}
-.brandname{font-size:10px;line-height:1.55;font-weight:bold;letter-spacing:2px}
-.tag{font-size:8px;letter-spacing:1.5px;color:var(--gold);border:1px solid #d9b87855;border-radius:30px;padding:8px 10px}
-.eyebrow{margin:0 0 13px;color:var(--gold);font-size:9px;letter-spacing:4px;text-transform:uppercase}
-h1{margin:0;font:400 clamp(40px,10vw,53px)/1.04 Georgia,'Times New Roman',serif;letter-spacing:-1.5px}
-.rule{width:48px;height:2px;background:var(--gold);margin:22px 0 18px}
-.role{margin:0;color:#e6d7ba;font-size:10px;font-weight:bold;letter-spacing:3px}
-.intro{margin:17px 0 29px;color:#c6c3bc;font-size:14px;line-height:1.75;max-width:310px}
-.section-title{display:flex;align-items:center;gap:12px;margin:0 0 14px;color:var(--muted);font-size:9px;letter-spacing:2px;text-transform:uppercase}
-.section-title:after{content:"";height:1px;flex:1;background:var(--line)}
-.social-shell{width:100%;max-width:400px;margin:0 auto;padding:9px;border-radius:999px;background:linear-gradient(150deg,#292b2e 0%,#090a0b 60%,#1b1c1e 100%);box-shadow:0 24px 36px #000b,0 2px 0 #ffffff14 inset,0 0 0 1px #ffffff0d}
-.social-dock{padding:13px 12px;border-radius:999px;background:radial-gradient(120% 160% at 30% 0%,#303236 0%,#151617 70%);box-shadow:0 8px 20px #000d inset,0 -1px 0 #ffffff14 inset;display:flex;justify-content:space-between;align-items:center;gap:7px}
-.knob{width:56px;height:56px;flex:0 1 56px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#eceded;background:linear-gradient(150deg,#303236,#101112);box-shadow:0 8px 14px #000b,0 1px 0 #ffffff1f inset;text-decoration:none;transition:transform .2s,filter .2s}
-.knob:hover{transform:translateY(-3px);filter:brightness(1.2)}
+body{margin:0;min-height:100svh;padding:26px 18px 34px;display:flex;justify-content:center;background:radial-gradient(90% 40% at 30% 0%,#26282b 0%,#111213 55%,#08090a 100%);font-family:'Montserrat',system-ui,sans-serif;color:var(--silver)}
+main{width:100%;max-width:430px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.photo-shell{width:100%;max-width:400px;padding:12px;border-radius:58px;background:linear-gradient(150deg,#303236 0%,#090a0b 58%,#242629 100%);box-shadow:0 34px 46px #000c,0 2px 0 #ffffff14 inset,0 0 0 1px #ffffff0d}
+.photo-frame{position:relative;aspect-ratio:1/1.08;border-radius:46px;overflow:hidden;background:#131415;box-shadow:0 10px 26px #000e inset,0 -1px 0 #ffffff14 inset}
+.photo-frame img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 14%;filter:contrast(1.05) saturate(.9)}
+.photo-frame:after{content:"";position:absolute;inset:0;border-radius:46px;box-shadow:0 14px 30px #000b inset,0 -2px 18px #0008 inset;background:linear-gradient(180deg,#0000 62%,#08090ad1 100%)}
+.identity{width:100%;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.hello{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:6px;color:#9a9da2}
+.hello:before,.hello:after{content:"";width:28px;height:1px;background:#4a4c50}
+h1{margin:0;font-family:'Pinyon Script',cursive;font-size:clamp(58px,15vw,68px);font-weight:400;line-height:.98;color:#f4f4f5;text-shadow:0 6px 22px #000c}
+.role{font-size:12px;font-weight:800;letter-spacing:6px;color:#b9bcc1;text-transform:uppercase}
+.intro{max-width:300px;margin:2px 0 0;color:#c9cbcf;font-size:15px;font-weight:500;line-height:1.6}
+.save{width:100%;max-width:280px;min-height:52px;border-radius:999px;background:linear-gradient(180deg,#f6f6f7,#cfd1d4);color:#0c0c0d;font-weight:800;font-size:13px;letter-spacing:2px;text-transform:uppercase;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 14px 28px #000b,0 1px 0 #fff inset;text-decoration:none;transition:filter .2s}
+.save:hover{filter:brightness(1.12)}
+.save svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.social-shell{width:100%;max-width:400px;padding:10px;border-radius:999px;background:linear-gradient(150deg,#303236 0%,#090a0b 60%,#242629 100%);box-shadow:0 28px 40px #000c,0 2px 0 #ffffff14 inset,0 0 0 1px #ffffff0d}
+.social-dock{padding:14px 16px;border-radius:999px;background:radial-gradient(120% 160% at 30% 0%,#2f3134 0%,#151617 70%);box-shadow:0 8px 20px #000d inset,0 -1px 0 #ffffff14 inset;display:flex;justify-content:space-between;align-items:center;gap:7px}
+.knob{width:56px;height:56px;flex:0 1 56px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#eceded;background:linear-gradient(150deg,#303236,#111213);box-shadow:0 8px 14px #000b,0 1px 0 #ffffff1f inset;text-decoration:none;transition:transform .2s,filter .2s}
+.knob:hover{transform:translateY(-3px);filter:brightness(1.35)}
 .knob svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
-.save{width:100%;max-width:280px;min-height:52px;margin:20px auto 0;border-radius:999px;background:linear-gradient(180deg,#f1eee7,#c9c5bc);color:#111214;font-weight:800;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 14px 28px #000b,0 1px 0 #ffffff inset;text-decoration:none}
-.save svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-footer{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:25px;color:#9a9da2;font-size:11px;font-weight:600;letter-spacing:1px}
+footer{display:flex;gap:22px;flex-wrap:wrap;justify-content:center;color:#9a9da2;font-size:12px;font-weight:600;letter-spacing:1px}
 footer a{color:#b9bcc1;text-decoration:none}
-@media(max-width:360px){.inner{padding:25px 18px 22px}.top{margin-bottom:40px}.knob{width:50px;height:50px;flex-basis:50px}.social-dock{padding:11px 9px;gap:5px}}
+@media(max-width:360px){body{padding:20px 14px 28px}.photo-shell{padding:9px;border-radius:48px}.photo-frame{border-radius:38px}.social-dock{padding:11px 10px;gap:5px}.knob{width:50px;height:50px;flex-basis:50px}.intro{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
 </style>
 </head>
 <body>
-<main><div class="inner">
-<header class="top">
-<div class="brand"><div class="mark">RS</div><div class="brandname">ROSHUPKI<br>SHOXRUX</div></div>
-<div class="tag">DIGITAL CARD</div>
-</header>
-<section aria-labelledby="name">
-<p class="eyebrow">Personal contact</p>
-<h1 id="name">Roshupki<br>Shoxrux</h1>
-<div class="rule"></div>
-<p class="role">SALES SPECIALIST</p>
-<p class="intro">Работаю на результат. Свяжитесь со мной — отвечу быстро и по делу.</p>
-</section>
-<section aria-label="Социальные сети и контакты">
-<p class="section-title">Мои контакты</p>
-<div class="social-shell"><nav class="social-dock">
-<a class="knob" href="https://t.me/o1Shoxrux" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21 3 3 10.5l6 2.2L11.2 20l3-4.2 4.8 3.6L21 3Z"/><path d="m9 12.7 8-5.7"/></svg></a>
-<a class="knob" href="https://www.instagram.com/01shoxrux/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
-<a class="knob" href="tel:+998971010711" aria-label="Позвонить"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></a>
-<a class="knob" href="mailto:shoh6600@icloud.com" aria-label="Написать на почту"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.5 8 6 8-6"/></svg></a>
-</nav></div>
-<a class="save" href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0AVERSION%3A3.0%0AFN%3ARoshupki%20Shoxrux%0ATEL%3BTYPE%3DCELL%3A%2B998971010711%0AEMAIL%3Ashoh6600%40icloud.com%0AEND%3AVCARD" download="Roshupki-Shoxrux.vcf"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-4 5 5 5-5M5 20h14"/></svg>Забрать мой контакт</a>
-</section>
-<footer><span>taplinkuzb.uz</span><a href="tel:+998971010711">+998 97 101 07 11</a></footer>
-</div></main>
+<main>
+  <div class="photo-shell"><div class="photo-frame"><img src="profile.jpg" alt="Roshupki Shoxrux"></div></div>
+  <section class="identity" aria-label="Профиль">
+    <div class="hello">HELLO</div>
+    <h1>Roshupki<br>Shoxrux</h1>
+    <div class="role">Sales Specialist</div>
+    <p class="intro">Работаю на результат. Свяжитесь со мной — отвечу быстро и по делу.</p>
+  </section>
+  <a class="save" href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0AVERSION%3A3.0%0AFN%3ARoshupki%20Shoxrux%0ATEL%3BTYPE%3DCELL%3A%2B998971010711%0AEMAIL%3Ashoh6600%40icloud.com%0AEND%3AVCARD" download="Roshupki-Shoxrux.vcf">
+    <svg viewBox="0 0 24 24"><path d="M12 4v11m-5-4 5 5 5-5M5 20h14"/></svg>
+    Забрать мой контакт
+  </a>
+  <div class="social-shell"><nav class="social-dock" aria-label="Социальные сети и контакты">
+    <a class="knob" href="https://t.me/o1Shoxrux" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21 3 3 10.5l6 2.2L11.2 20l3-4.2 4.8 3.6L21 3Z"/><path d="m9 12.7 8-5.7"/></svg></a>
+    <a class="knob" href="https://www.instagram.com/01shoxrux/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+    <a class="knob" href="tel:+998971010711" aria-label="Позвонить"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></a>
+    <a class="knob" href="mailto:shoh6600@icloud.com" aria-label="Написать на почту"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.5 8 6 8-6"/></svg></a>
+  </nav></div>
+  <footer><span>taplinkuzb.uz</span><a href="tel:+998971010711">+998 97 101 07 11</a></footer>
+</main>
 </body>
 </html>
