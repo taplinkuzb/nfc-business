@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050505">
+<title>Sardor Abdusadikov — Personal Profile</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;padding:26px 16px;display:grid;place-items:center;font-family:Arial,Helvetica,sans-serif;color:#f5f5f5;background:radial-gradient(ellipse at 50% 0%,#242424 0,#0c0c0c 42%,#020202 100%)}
+.card{width:min(100%,430px);padding:34px 24px 27px;border:1px solid #555;border-radius:28px;background:linear-gradient(145deg,#151515 0%,#050505 45%,#101010 100%);box-shadow:0 22px 70px #000,inset 0 1px 0 #ffffff18;position:relative;overflow:hidden}
+.card:before,.card:after{content:"";position:absolute;width:190px;height:190px;pointer-events:none;opacity:.18;transform:rotate(45deg)}
+.card:before{top:-145px;left:-115px;background:linear-gradient(135deg,#fff,transparent 65%)}
+.card:after{bottom:-150px;right:-125px;background:linear-gradient(315deg,#fff,transparent 65%)}
+.content{position:relative;z-index:1;text-align:center}
+.monogram{font-family:Georgia,serif;font-size:clamp(76px,19vw,104px);line-height:1;letter-spacing:-9px;color:#eee;text-shadow:0 2px 1px #777,0 8px 22px #000}
+.name{margin:18px 0 0;font-family:Georgia,serif;font-size:clamp(19px,5vw,25px);letter-spacing:2.1px;text-transform:uppercase;color:#f0f0f0}
+.rule{width:112px;height:2px;background:linear-gradient(90deg,transparent,#eee,transparent);margin:26px auto}
+.eyebrow{font-size:12px;letter-spacing:6px;color:#c8c8c8;text-transform:uppercase}
+.subtitle{margin:38px 0 24px;color:#ddd;font-size:18px;line-height:1.55}
+a{font:inherit;text-decoration:none}
+.contact{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:66px;border-radius:999px;background:linear-gradient(180deg,#f3f3f3,#a9a9a9);color:#090909;font-size:18px;font-weight:700;box-shadow:0 5px 20px #0008;border:1px solid #eee}
+.phone{margin-top:16px;display:flex;align-items:center;justify-content:center;gap:13px;min-height:62px;border:1px solid #777;border-radius:999px;color:#f2f2f2;background:#080808;font-size:18px}
+.socials{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.social{display:flex;align-items:center;justify-content:center;gap:10px;min-height:66px;border:1px solid #777;border-radius:22px;background:#080808;color:#f4f4f4;font-size:17px}
+.social svg{width:25px;height:25px;flex:none}
+.success{margin-top:32px;font-size:12px;letter-spacing:8px;color:#d5d5d5}
+a:focus-visible{outline:2px solid white;outline-offset:4px}
+@media(max-width:360px){.card{padding:28px 17px 23px}.social{font-size:15px}.subtitle{font-size:16px}}
+</style>
+</head>
+<body>
+<main class="card"><div class="content">
+<div class="monogram" aria-label="SA">SA</div>
+<h1 class="name">Sardor Abdusadikov</h1><div class="rule"></div>
+<div class="eyebrow">Personal Profile</div>
+<p class="subtitle">Свяжитесь со мной<br>удобным способом</p>
+<a class="contact" href="sardor-abdusadikov.vcf" download><span aria-hidden="true" style="font-size:30px;line-height:1">＋</span> Добавить контакт</a>
+<a class="phone" href="tel:+998901880986"><span aria-hidden="true">☎</span> Позвонить&nbsp; +998 90 188 09 86</a>
+<div class="socials">
+<a class="social" href="https://instagram.com/abumuhammadali86" target="_blank" rel="noopener">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
+<a class="social" href="https://t.me/Goldd86" target="_blank" rel="noopener">
+<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.7 4.4 18.5 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.6.6-1.2.6l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.7 13.7.8 12.2c-1.1-.3-1.1-1 .2-1.5L20.2 3.3c.9-.3 1.7.2 1.5 1.1Z"/></svg>Telegram</a>
+</div><div class="success">SUCCESS</div>
+</div></main>
+</body></html>
