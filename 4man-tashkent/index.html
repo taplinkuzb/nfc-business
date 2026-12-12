@@ -22,8 +22,8 @@ main{width:100%;max-width:440px;display:flex;flex-direction:column;align-items:c
 .city{margin-top:14px;font-size:13px;font-weight:600;letter-spacing:9px;padding-left:9px;color:var(--gold2)}
 .eyebrow{font-size:10px;letter-spacing:4px;color:var(--gold);font-weight:700;margin-top:26px}
 .intro{max-width:310px;margin:0 auto;color:#d0c4b2;text-align:center;font-size:14px;line-height:1.7}
-.actions{width:100%;display:flex;flex-direction:column;gap:12px}
-.action{min-height:64px;display:flex;align-items:center;gap:15px;padding:0 19px;border:1px solid #c99b5050;border-radius:4px;background:linear-gradient(110deg,#20190f,#100e0b 70%);color:var(--text);text-decoration:none;box-shadow:0 10px 25px #0006;transition:transform .18s,border-color .18s}
+.actions{width:100%;display:flex;flex-direction:column;gap:12px;position:relative}.actions:before{content:"";height:2px;width:46px;margin:0 auto 1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.75}
+.action{min-height:64px;display:flex;align-items:center;gap:15px;padding:0 19px;border:1px solid #c99b5068;border-radius:4px;background:linear-gradient(110deg,#292014 0%,#17120c 32%,#100e0b 78%);color:var(--text);text-decoration:none;box-shadow:0 10px 25px #0006;transition:transform .18s,border-color .18s}
 .action:hover{transform:translateY(-2px);border-color:#e4bd78}
 .app-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;overflow:hidden;flex:none;background:#fff;box-shadow:0 3px 9px #0008,0 1px 2px #ffffff55 inset}
 .app-icon svg{width:100%;height:100%;display:block}
@@ -33,7 +33,7 @@ main{width:100%;max-width:440px;display:flex;flex-direction:column;align-items:c
 .label strong{font-size:13px;letter-spacing:1px}
 .label small{font-size:11px;color:var(--muted)}
 .arrow{margin-left:auto;color:var(--gold);font-size:20px}
-footer{color:#8f826e;font-size:10px;letter-spacing:3px;text-align:center}
+footer{color:#a58a60;font-size:10px;letter-spacing:3px;text-align:center}
 @media(max-width:360px){body{padding:20px 14px}.brand-panel{padding:34px 14px}.action{padding:0 14px}}
 </style>
 </head>
